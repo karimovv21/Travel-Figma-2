@@ -1,0 +1,378 @@
+:root {
+  --w: #ffffff;
+  --b: #000000;
+  --bl: #2659c3;
+  --f: #141414;
+  --g: #7f7f7f;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  overflow-x: hidden;
+  font-family: sans-serif;
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 26px 52px;
+}
+
+nav h1 {
+  font-family: Helvetica;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 35.42px;
+  line-height: 100%;
+  color: var(--w);
+}
+
+.links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.links a {
+  font-family: Helvetica;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 17.71px;
+  line-height: 100%;
+  color: var(--w);
+  text-decoration: none;
+}
+
+header {
+  height: 931px;
+  background-image:
+    linear-gradient(to bottom, transparent 60%, white),
+    url(./images/travel\ bg.svg);
+
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+.container {
+  padding: 44px 132px;
+}
+
+.container h1 {
+  font-family: "Helvetica", sans-serif;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 79.71px;
+  line-height: 100%;
+  color: var(--w);
+}
+
+.container-2 {
+  width: 1246px;
+  height: 66px;
+  border-radius: 17.71px;
+  padding: 8px 2rem;
+  backdrop-filter: blur(35px);
+  margin-top: 44px;
+  gap: 35px;
+  display: flex;
+  align-items: center;
+}
+
+.items {
+  display: flex;
+  align-items: center;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 162px;
+  height: 48px;
+  padding: 13px 8px;
+  border-bottom-width: 2.21px;
+}
+
+.item h2 {
+  font-family: Helvetica;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 17.71px;
+  line-height: 100%;
+  color: var(--w);
+}
+
+.container-2 :nth-child(4) h2 {
+  font-size: 15px;
+}
+
+.items svg {
+  position: absolute;
+  margin-left: 8px;
+  margin-top: -13px;
+}
+
+.items input {
+  width: 418px;
+  height: 48px;
+  padding: 13px 8px;
+  border-bottom-width: 2.21px;
+  outline: none;
+  border: none;
+  background: none;
+  padding-left: 40px;
+  color: var(--w);
+  font-family: Helvetica;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 17.71px;
+  line-height: 100%;
+}
+
+.container-2 button {
+  width: 162px;
+  height: 46px;
+  border-radius: 35.42px;
+  padding: 13px 35px;
+  border-bottom-width: 2.21px;
+  border: none;
+  font-family: Helvetica;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 17.71px;
+  line-height: 100%;
+  color: var(--bl);
+}
+
+.container h5 {
+  font-family: Helvetica;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 35.42px;
+  line-height: 100%;
+  color: var(--w);
+  margin-top: 44px;
+}
+
+.cards {
+  display: flex;
+  gap: 26px;
+  margin-top: 35px;
+}
+
+.card {
+  width: 378px;
+  height: 610px;
+  border-radius: 17.71px;
+  padding: 18px;
+  box-shadow: 0px 4.43px 17.71px 0px #9e9e9e40;
+  background-color: var(--w);
+}
+
+.text {
+  margin-top: 26.57px;
+}
+
+.start {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.start h1 {
+  font-family: Netflix Sans;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 26.57px;
+  line-height: 100%;
+  color: var(--f);
+}
+
+.text h6 {
+  font-family: Netflix Sans;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 17.71px;
+  line-height: 100%;
+  color: var(--g);
+}
+
+.flex {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  margin-top: 27px;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.column h2 {
+  font-family: Netflix Sans;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 13.28px;
+  line-height: 100%;
+  color: var(--g);
+}
+
+ul {
+  margin-top: 18px;
+}
+
+li {
+  color: var(--g);
+  margin-left: 18px;
+  font-family: Netflix Sans;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 17.71px;
+  line-height: 100%;
+  margin-top: 8px;
+}
+
+.cost {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  margin-top: 32px;
+}
+
+.cost h2 {
+  font-family: Netflix Sans;
+  font-weight: 100;
+  font-style: Thin;
+  font-size: 17.71px;
+  line-height: 100%;
+  text-decoration: line-through;
+}
+
+.cost strong {
+  font-family: Netflix Sans;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 26.57px;
+  line-height: 100%;
+  color: var(--f);
+}
+
+.cost h3 {
+  font-family: Netflix Sans;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 13.28px;
+  line-height: 100%;
+  color: var(--g);
+  display: flex;
+  gap: 3px;
+  align-items: end;
+}
+
+section {
+  padding: 450px 132px;
+}
+
+.container-3 {
+    margin-top: 50px;
+}
+
+.container-3 h4 {
+  font-family: Helvetica;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 35.42px;
+  line-height: 100%;
+  color: var(--f);
+}
+
+footer {
+  background-color: var(--f);
+  padding: 45px 132px;
+  position: relative;
+  z-index: 1;
+  margin-top: -320px;
+  height: 318px;
+  width: 100%;
+}
+
+.footer {
+  display: flex;
+  gap: 138px;
+}
+
+.end-2 {
+  display: flex;
+  gap: 182px;
+}
+
+footer h1 {
+  font-family: Helvetica;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 35.42px;
+  line-height: 100%;
+  color: var(--w);
+}
+
+.end a {
+  text-decoration: none;
+  font-family: Helvetica;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 14px;
+  line-height: 100%;
+  color: #808080;
+}
+
+.link {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.line {
+  margin-top: 23px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.line button {
+  width: 115px;
+  height: 40px;
+  padding: 11px 16px;
+  border-width: 1.11px;
+  background: none;
+  border: 1.11px solid #808080;
+  font-family: Netflix Sans;
+  font-weight: 400;
+  font-size: 14.39px;
+  line-height: 100%;
+  color: #808080;
+}
+
+.end h6 {
+  font-family: Netflix Sans;
+  font-weight: 300;
+  font-size: 12.18px;
+  line-height: 100%;
+  color: #808080;
+  margin-top: 22px;
+}
